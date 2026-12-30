@@ -1,0 +1,18 @@
+PDF 总页数 29 标题数 29
+书签 29 文件字节 799104
+页标及字框通过。唯一外部文献链接 14
+https://arxiv.org/pdf/1111.2747#page=3
+https://arxiv.org/pdf/1206.4451#page=6
+https://arxiv.org/pdf/1208.1478#page=14
+https://arxiv.org/pdf/1903.05796#page=7
+https://arxiv.org/pdf/2111.01075#page=8
+https://arxiv.org/pdf/2202.11590#page=14
+https://arxiv.org/pdf/2403.17868#page=15
+https://arxiv.org/pdf/2507.07961#page=6
+https://arxiv.org/pdf/2602.17430
+https://arxiv.org/pdf/2603.04493#page=32
+https://arxiv.org/pdf/2607.27015
+https://arxiv.org/pdf/2611.34468#page=30
+https://arxiv.org/pdf/quant-ph/0307130#page=7
+https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf
+OK

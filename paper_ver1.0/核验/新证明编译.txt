@@ -1,0 +1,16 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+Sample.lean 8110a4da62ba7bacdb9245b88812792d54dff64f155d0e147d58abc2c8658168
+def Observable.Sample.cap : {R : Type} → [CommRing R] → [inst : LE R] → [DecidableLE R] → R → R → R :=
+fun {R} [CommRing R] [LE R] [DecidableLE R] a x => if a * x ≤ 1 then x * (a * x) else x
+Observable.Sample.scalar {R : Type} [CommRing R] [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R]
+  [OrderedRing R] (q u z a b c : R) (hq : 0 ≤ q) (hlo : -1 ≤ z) (hhi : z ≤ 1) (ha : -c ≤ a) (hb : a ≤ c)
+  (hu : u = z * (a + b)) (hs : q * z ^ 2 ≤ u) : q * u ≤ 2 * q * c + b ^ 2
+Observable.Sample.heavy {R : Type} [CommRing R] [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R]
+  [OrderedRing R] (x y w : R) (hy : 0 ≤ y) (hl : 2 * y ≤ x) (mass : w ≤ x ^ 2) : w ≤ 4 * (x - y) ^ 2
+Observable.Sample.fold_pair {R : Type} [CommRing R] [LE R] [LT R] [Std.LawfulOrderLT R] [Std.IsLinearOrder R]
+  [OrderedRing R] [DecidableLE R] (a x y : R) (ha : 0 ≤ a) (hy : 0 ≤ y) (hx : y ≤ x) :
+  Observable.Sample.cap a (x + y) ≤ 4 * Observable.Sample.cap a x
+'Observable.Sample.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observable.Sample.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observable.Sample.fold_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+仅 Lean 编译

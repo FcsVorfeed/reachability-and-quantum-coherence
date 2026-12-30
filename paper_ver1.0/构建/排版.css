@@ -1,0 +1,43 @@
+@page{size:A4;margin:0}
+:root{--ink:#132b3e;--green:#056456;--rule:#b4cece;--warm:#ac491e;--sans:"Microsoft YaHei","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#ecf1f1;color:var(--ink);font:16.4px/1.75 "Cambria","SimSun",serif}
+article{width:210mm;background:white;position:relative;padding:14.5mm 18mm 17mm;margin:24px auto;box-shadow:0 1px 12px #183b481a}
+header,footer{display:flex;align-items:baseline;justify-content:space-between;letter-spacing:.045em;font:12px/1.5 var(--sans);color:#556f7c}
+header{border-bottom:1px solid var(--rule);padding-bottom:10px;margin:0 0 21px}
+header span{font-weight:700;color:var(--green);border-left:4px solid var(--green);padding-left:10px}
+footer{margin-top:1em;border-top:1px solid var(--rule);padding-top:9px}
+footer b{font-size:14px;color:var(--green)}
+h1,h2,h3,strong{font-family:var(--sans);line-height:1.48}
+h1,h2,h3{font-weight:700}h1{font-size:1.78em;letter-spacing:.02em;margin:.62em 0 .25em}h2{font-size:1.43em;margin:0 0 .72em;letter-spacing:.015em}
+h3{color:var(--green);font-size:1.1em;margin:1.08em 0 .52em}h2+h3{margin-top:.52em}
+p,ol,ul{margin:.62em 0}ol,ul{padding-left:1.35em}
+p,li{text-align:justify;overflow-wrap:anywhere}li{margin:.45em 0;padding-left:.2em}li::marker{color:var(--green);font-weight:bold}
+strong{color:#10514b;font-size:.98em}
+#p1 main>p:first-of-type{margin:0 0 1.3em;font:1.05em/1.5 var(--sans)}
+#p1 main>p:first-of-type strong{color:var(--warm)}
+blockquote{border-left:3px solid var(--green);background:#f0f7f6;margin:1.25em 0;padding:.78em 1.1em}
+blockquote p{margin:0;font: .96em/1.85 var(--sans)}
+a{color:#055f57;text-decoration:none;border-bottom:1px solid #aeccca}
+table{width:100%;border-collapse:collapse;font:.93em/1.52 var(--sans);margin:.83em 0;border-top:1px solid var(--green)}
+th,td{border-bottom:1px solid #d0dfe0;padding:.51em .68em;text-align:left;vertical-align:middle}
+th{background:#eff6f6;color:var(--green)}
+img{display:block;width:100%;margin:1em 0}
+main .katex{font-size:1.026em}
+main .katex-display{margin:.87em 0}
+main .katex-display>.katex{font-size:1.095em}
+.katex .tag{color:var(--green)}
+#p28 p{font-size:.961em;line-height:1.53;text-align:left;margin:.78em 0;padding-left:1.85em;text-indent:-1.85em}
+@media print{
+body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{break-after:page;margin:0;box-shadow:none;height:296.85mm}article:last-child{break-after:auto}
+footer{position:absolute;bottom:12.5mm;left:18mm;right:18mm}
+}
+@media screen and (max-width:830px){
+article{width:100%;padding:1.35em 1em;margin:10px 0}
+main{font-size:16px;line-height:1.8}h2{font-size:1.25em}h1{font-size:1.4em}
+main .katex-display{overflow-x:auto;overflow-y:hidden;padding:.5em 0}
+.katex-display>.katex{min-width:max-content;padding:0 2.5em}
+header,footer{font-size:10.5px}td,th{padding:.4em;font-size:.86em}
+}

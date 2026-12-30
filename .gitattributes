@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Preserve the original paper, logs and Lean source byte for byte on all platforms.
+paper_ver1.0/** -text whitespace=cr-at-eol,-blank-at-eof
+*.pdf binary
+*.xz binary
+*.html linguist-generated=true

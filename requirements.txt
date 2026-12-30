@@ -1,0 +1,2 @@
+# Only the density matrix checks use NumPy.
+numpy>=1.26,<3

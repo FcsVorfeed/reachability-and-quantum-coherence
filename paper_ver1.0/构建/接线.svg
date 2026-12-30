@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" role="img" aria-label="甲区两个串联菱形，乙区三条并行支路。一条可达路线用橙色标出。">
+<rect x="2" y="2" width="894" height="214" rx="12" fill="#f1f6f6"/>
+<g font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#154157">
+<text x="50" y="35" font-weight="bold">甲区　两个菱形</text><text x="581" y="35" font-weight="bold">乙区　三条支路</text>
+<g stroke="#81a4ab" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 119 218 170 325 119 432 68 540 119 670 59 798 119 670 180 540 119" />
+<path d="M48 119H110L218 68 325 119 432 170 540 119H852" stroke="#bc531c" stroke-width="6"/>
+<path d="M540 15V202" stroke-width="1.5" stroke-dasharray="4 5"/>
+</g>
+<g fill="white" stroke="#64888e" stroke-width="3">
+<circle cx="218" cy="170" r="8"/><circle cx="432" cy="68" r="8"/><circle cx="670" cy="59" r="8"/><circle cx="670" cy="180" r="8"/>
+</g>
+<g fill="#bc531c" stroke="white" stroke-width="2.5">
+<circle cx="110" cy="119" r="10"/><circle cx="218" cy="68" r="9"/><circle cx="325" cy="119" r="10"/><circle cx="432" cy="170" r="9"/><circle cx="540" cy="119" r="10"/><circle cx="670" cy="119" r="9"/><circle cx="798" cy="119" r="10"/>
+</g>
+<path d="M850 110 867 119 850 128Z" fill="#bc531c"/>
+<text x="39" y="99">入口</text><text x="821" y="99">出口</text>
+<text x="792" y="154" font-family="Cambria" font-style="italic" font-size="22">D</text>
+<text x="46" y="201" font-size="16" fill="#a54117">粗线标出一条合法路线</text>
+</g></svg>
